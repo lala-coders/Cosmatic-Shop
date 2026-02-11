@@ -1,0 +1,967 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>BeautyBloom - Premium Cosmetics & Skincare</title>
+  <script src="https://cdn.tailwindcss.com/3.4.16"></script>
+  <script>tailwind.config = { theme: { extend: { colors: { primary: '#FF6B9D', secondary: '#FFD700' }, borderRadius: { 'none': '0px', 'sm': '4px', DEFAULT: '8px', 'md': '12px', 'lg': '16px', 'xl': '20px', '2xl': '24px', '3xl': '32px', 'full': '9999px', 'button': '8px' } } } }</script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Pacifico&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/remixicon/4.6.0/remixicon.min.css">
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body class="bg-gray-50">
+  <!-- Header -->
+  <header class="header-nav fixed w-full z-50 py-4 px-6 bg-opacity-40 bg-white">
+    <div class="container mx-auto flex items-center justify-between">
+      <a href="#" class="text-3xl font-['Pacifico'] text-primary">BeautyBloom</a>
+      <nav class="hidden md:flex items-center space-x-8">
+        <a href="#" class="text-gray-800 hover:text-primary font-medium relative group">
+          Home
+          <span class="absolute bottom-0 left-0 w-0 h-0.5 bg-primary group-hover:w-full transition-all duration-300"></span>
+        </a>
+        <a href="#categories" class="text-gray-800 hover:text-primary font-medium relative group">
+          Categories
+          <span class="absolute bottom-0 left-0 w-0 h-0.5 bg-primary group-hover:w-full transition-all duration-300"></span>
+        </a>
+        <a href="#about" class="text-gray-800 hover:text-primary font-medium relative group">
+          About Us
+          <span class="absolute bottom-0 left-0 w-0 h-0.5 bg-primary group-hover:w-full transition-all duration-300"></span>
+        </a>
+        <a href="#testimonials" class="text-gray-800 hover:text-primary font-medium relative group">
+          Reviews
+          <span class="absolute bottom-0 left-0 w-0 h-0.5 bg-primary group-hover:w-full transition-all duration-300"></span>
+        </a>
+        <a href="#contact" class="text-gray-800 hover:text-primary font-medium relative group">
+          Contact
+          <span class="absolute bottom-0 left-0 w-0 h-0.5 bg-primary group-hover:w-full transition-all duration-300"></span>
+        </a>
+      </nav>
+      <div class="flex items-center space-x-4">
+        <div class="relative hidden md:block">
+          <input type="text" placeholder="Search products..."
+            class="pl-10 pr-4 py-2 rounded-full text-sm border-none bg-gray-100 focus:outline-none focus:ring-2 focus:ring-primary/30 w-48">
+          <div class="absolute left-3 top-1/2 transform -translate-y-1/2 w-5 h-5 flex items-center justify-center text-gray-500">
+            <i class="ri-search-line"></i>
+          </div>
+        </div>
+        <a href="#" class="relative w-10 h-10 flex items-center justify-center text-gray-700 hover:text-primary">
+          <i class="ri-shopping-cart-2-line text-xl"></i>
+          <span class="absolute -top-1 -right-1 bg-primary text-white text-xs w-5 h-5 flex items-center justify-center rounded-full">3</span>
+        </a>
+        <a href="#" class="w-10 h-10 flex items-center justify-center bg-green-500 text-white rounded-full whatsapp-btn">
+          <i class="ri-whatsapp-line text-xl"></i>
+        </a>
+        <button class="md:hidden w-10 h-10 flex items-center justify-center" id="mobile-menu-button">
+          <i class="ri-menu-line text-2xl"></i>
+        </button>
+      </div>
+    </div>
+    <!-- Mobile Menu -->
+    <div class="md:hidden bg-white absolute w-full left-0 top-full shadow-lg py-4 px-6 hidden" id="mobile-menu">
+      <div class="flex items-center mb-4">
+        <input type="text" placeholder="Search products..."
+          class="pl-10 pr-4 py-2 rounded-full text-sm border-none bg-gray-100 focus:outline-none focus:ring-2 focus:ring-primary/30 w-full">
+        <div class="absolute left-9 top-7 transform -translate-y-1/2 w-5 h-5 flex items-center justify-center text-gray-500">
+          <i class="ri-search-line"></i>
+        </div>
+      </div>
+      <nav class="flex flex-col space-y-4">
+        <a href="#" class="text-gray-800 hover:text-primary font-medium py-2">Home</a>
+        <a href="#categories" class="text-gray-800 hover:text-primary font-medium py-2">Categories</a>
+        <a href="#about" class="text-gray-800 hover:text-primary font-medium py-2">About Us</a>
+        <a href="#testimonials" class="text-gray-800 hover:text-primary font-medium py-2">Reviews</a>
+        <a href="#contact" class="text-gray-800 hover:text-primary font-medium py-2">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="relative w-full h-[100vh] flex items-center"
+    style="background-image: url('beauty.jpg'); background-size: cover; background-position: center;">
+    <div class="absolute inset-0 bg-black bg-opacity-40"></div>
+    <div class="container mx-auto px-6 relative z-10 w-full">
+      <div class="max-w-2xl">
+        <h1 class="text-5xl md:text-6xl font-bold text-white mb-4 serif-font">Discover Your Natural Glow</h1>
+        <p class="text-xl text-white mb-8 max-w-lg">Premium cosmetics and skincare crafted with nature's finest ingredients for radiant, healthy skin.</p>
+        <div class="flex flex-wrap gap-4">
+          <a href="#products" class="bg-primary hover:bg-primary/90 text-white px-8 py-3 rounded-button font-medium transition-all whitespace-nowrap">Shop Now</a>
+          <a href="#categories" class="bg-white hover:bg-gray-100 text-gray-800 px-8 py-3 rounded-button font-medium transition-all whitespace-nowrap">View Collection</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Categories Section -->
+  <section id="categories" class="py-16 px-6">
+    <div class="container mx-auto">
+      <div class="text-center mb-12">
+        <h2 class="text-3xl md:text-4xl font-bold mb-4 serif-font">Beauty Categories</h2>
+        <p class="text-gray-600 max-w-2xl mx-auto">Explore our carefully curated collection of premium beauty products designed to enhance your natural beauty and boost your confidence.</p>
+      </div>
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+        <!-- Category 1: Skincare -->
+        <div class="category-card bg-white rounded-lg shadow-md overflow-hidden transition-all">
+          <div class="h-64 overflow-hidden">
+            <img src="https://readdy.ai/api/search-image?query=Beautiful%20skincare%20products%20collection%20including%20serums%2C%20moisturizers%2C%20face%20masks%2C%20cleansers%20arranged%20elegantly%20on%20marble%20surface%2C%20professional%20product%20photography%2C%20soft%20lighting%2C%20luxury%20beauty%20aesthetic&width=600&height=400&seq=cat1&orientation=landscape"
+              alt="Skincare Products" class="w-full h-full object-cover object-top">
+          </div>
+          <div class="p-6">
+            <h3 class="text-2xl font-semibold mb-3 serif-font">Skincare</h3>
+            <p class="text-gray-600 mb-4">Luxurious serums, moisturizers, cleansers, and masks for every skin type.</p>
+            <div class="flex flex-wrap gap-2 mb-4">
+              <span class="bg-gray-100 text-gray-700 px-3 py-1 rounded-full text-sm">Serums</span>
+              <span class="bg-gray-100 text-gray-700 px-3 py-1 rounded-full text-sm">Moisturizers</span>
+              <span class="bg-gray-100 text-gray-700 px-3 py-1 rounded-full text-sm">Cleansers</span>
+              <span class="bg-gray-100 text-gray-700 px-3 py-1 rounded-full text-sm">Masks</span>
+              <span class="bg-gray-100 text-gray-700 px-3 py-1 rounded-full text-sm">Toners</span>
+            </div>
+            <a href="#" class="inline-flex items-center text-primary font-medium hover:underline">
+              Explore Collection
+              <i class="ri-arrow-right-line ml-2"></i>
+            </a>
+          </div>
+        </div>
+
+        <!-- Category 2: Makeup -->
+        <div class="category-card bg-white rounded-lg shadow-md overflow-hidden transition-all">
+          <div class="h-64 overflow-hidden">
+            <img src="https://readdy.ai/api/search-image?query=Beautiful%20makeup%20products%20collection%20including%20lipsticks%2C%20eyeshadow%20palettes%2C%20foundations%2C%20brushes%20arranged%20elegantly%2C%20professional%20product%20photography%2C%20soft%20lighting%2C%20luxury%20beauty%20aesthetic&width=600&height=400&seq=cat2&orientation=landscape"
+              alt="Makeup Products" class="w-full h-full object-cover object-top">
+          </div>
+          <div class="p-6">
+            <h3 class="text-2xl font-semibold mb-3 serif-font">Makeup</h3>
+            <p class="text-gray-600 mb-4">Professional-grade cosmetics for flawless looks from day to night.</p>
+            <div class="flex flex-wrap gap-2 mb-4">
+              <span class="bg-gray-100 text-gray-700 px-3 py-1 rounded-full text-sm">Lipsticks</span>
+              <span class="bg-gray-100 text-gray-700 px-3 py-1 rounded-full text-sm">Foundation</span>
+              <span class="bg-gray-100 text-gray-700 px-3 py-1 rounded-full text-sm">Eyeshadow</span>
+              <span class="bg-gray-100 text-gray-700 px-3 py-1 rounded-full text-sm">Mascara</span>
+            </div>
+            <a href="#" class="inline-flex items-center text-primary font-medium hover:underline">
+              Explore Collection
+              <i class="ri-arrow-right-line ml-2"></i>
+            </a>
+          </div>
+        </div>
+
+        <!-- Category 3: Haircare -->
+        <div class="category-card bg-white rounded-lg shadow-md overflow-hidden transition-all">
+          <div class="h-64 overflow-hidden">
+            <img src="https://readdy.ai/api/search-image?query=Beautiful%20haircare%20products%20collection%20including%20shampoos%2C%20conditioners%2C%20hair%20oils%2C%20treatments%20arranged%20elegantly%2C%20professional%20product%20photography%2C%20soft%20lighting%2C%20luxury%20beauty%20aesthetic&width=600&height=400&seq=cat3&orientation=landscape"
+              alt="Haircare Products" class="w-full h-full object-cover object-top">
+          </div>
+          <div class="p-6">
+            <h3 class="text-2xl font-semibold mb-3 serif-font">Haircare</h3>
+            <p class="text-gray-600 mb-4">Nourishing shampoos, conditioners, and treatments for gorgeous hair.</p>
+            <div class="flex flex-wrap gap-2 mb-4">
+              <span class="bg-gray-100 text-gray-700 px-3 py-1 rounded-full text-sm">Shampoos</span>
+              <span class="bg-gray-100 text-gray-700 px-3 py-1 rounded-full text-sm">Conditioners</span>
+              <span class="bg-gray-100 text-gray-700 px-3 py-1 rounded-full text-sm">Hair Oils</span>
+            </div>
+            <a href="#" class="inline-flex items-center text-primary font-medium hover:underline">
+              Explore Collection
+              <i class="ri-arrow-right-line ml-2"></i>
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Products Section -->
+  <section id="products" class="py-16 px-6 bg-gray-50">
+    <div class="container mx-auto">
+      <div class="text-center mb-12">
+        <h2 class="text-3xl md:text-4xl font-bold mb-4 serif-font">Featured Products</h2>
+        <p class="text-gray-600 max-w-2xl mx-auto">Discover our bestselling beauty essentials, loved by thousands of customers worldwide.</p>
+      </div>
+      <div class="flex flex-col lg:flex-row gap-8">
+        <!-- Filters Sidebar -->
+        <div class="lg:w-1/4">
+          <div class="bg-white rounded-lg shadow-md p-6 sticky top-24">
+            <div class="flex items-center justify-between mb-6">
+              <h3 class="text-xl font-semibold">Filters</h3>
+              <button class="text-primary text-sm font-medium hover:underline">Clear All</button>
+            </div>
+            
+            <!-- Category Filter -->
+            <div class="mb-6">
+              <h4 class="font-medium mb-3">Category</h4>
+              <div class="space-y-2">
+                <label class="flex items-center cursor-pointer">
+                  <input type="checkbox" class="custom-checkbox mr-3">
+                  <span class="text-gray-700">Skincare</span>
+                  <span class="text-gray-400 text-sm ml-auto">32</span>
+                </label>
+                <label class="flex items-center cursor-pointer">
+                  <input type="checkbox" class="custom-checkbox mr-3">
+                  <span class="text-gray-700">Makeup</span>
+                  <span class="text-gray-400 text-sm ml-auto">28</span>
+                </label>
+                <label class="flex items-center cursor-pointer">
+                  <input type="checkbox" class="custom-checkbox mr-3">
+                  <span class="text-gray-700">Haircare</span>
+                  <span class="text-gray-400 text-sm ml-auto">18</span>
+                </label>
+                <label class="flex items-center cursor-pointer">
+                  <input type="checkbox" class="custom-checkbox mr-3">
+                  <span class="text-gray-700">Body Care</span>
+                  <span class="text-gray-400 text-sm ml-auto">15</span>
+                </label>
+                <label class="flex items-center cursor-pointer">
+                  <input type="checkbox" class="custom-checkbox mr-3">
+                  <span class="text-gray-700">Fragrance</span>
+                  <span class="text-gray-400 text-sm ml-auto">12</span>
+                </label>
+              </div>
+            </div>
+
+            <!-- Skin Type Filter -->
+            <div class="mb-6">
+              <h4 class="font-medium mb-3">Skin Type</h4>
+              <div class="space-y-2">
+                <label class="flex items-center cursor-pointer">
+                  <input type="checkbox" class="custom-checkbox mr-3">
+                  <span class="text-gray-700">All Skin Types</span>
+                  <span class="text-gray-400 text-sm ml-auto">45</span>
+                </label>
+                <label class="flex items-center cursor-pointer">
+                  <input type="checkbox" class="custom-checkbox mr-3">
+                  <span class="text-gray-700">Dry Skin</span>
+                  <span class="text-gray-400 text-sm ml-auto">22</span>
+                </label>
+                <label class="flex items-center cursor-pointer">
+                  <input type="checkbox" class="custom-checkbox mr-3">
+                  <span class="text-gray-700">Oily Skin</span>
+                  <span class="text-gray-400 text-sm ml-auto">18</span>
+                </label>
+                <label class="flex items-center cursor-pointer">
+                  <input type="checkbox" class="custom-checkbox mr-3">
+                  <span class="text-gray-700">Combination</span>
+                  <span class="text-gray-400 text-sm ml-auto">14</span>
+                </label>
+                <label class="flex items-center cursor-pointer">
+                  <input type="checkbox" class="custom-checkbox mr-3">
+                  <span class="text-gray-700">Sensitive</span>
+                  <span class="text-gray-400 text-sm ml-auto">11</span>
+                </label>
+              </div>
+            </div>
+
+            <!-- Concern Filter -->
+            <div class="mb-6">
+              <h4 class="font-medium mb-3">Skin Concern</h4>
+              <div class="space-y-2">
+                <label class="flex items-center cursor-pointer">
+                  <input type="checkbox" class="custom-checkbox mr-3">
+                  <span class="text-gray-700">Anti-Aging</span>
+                  <span class="text-gray-400 text-sm ml-auto">24</span>
+                </label>
+                <label class="flex items-center cursor-pointer">
+                  <input type="checkbox" class="custom-checkbox mr-3">
+                  <span class="text-gray-700">Acne</span>
+                  <span class="text-gray-400 text-sm ml-auto">16</span>
+                </label>
+                <label class="flex items-center cursor-pointer">
+                  <input type="checkbox" class="custom-checkbox mr-3">
+                  <span class="text-gray-700">Brightening</span>
+                  <span class="text-gray-400 text-sm ml-auto">19</span>
+                </label>
+              </div>
+            </div>
+
+            <!-- Price Range -->
+            <div>
+              <h4 class="font-medium mb-3">Price Range</h4>
+              <div class="mb-4">
+                <input type="range" min="100" max="10000" value="5000" class="custom-range" id="price-range">
+              </div>
+              <div class="flex items-center justify-between">
+                <span class="text-gray-600 text-sm">₹100</span>
+                <span class="text-gray-800 font-medium" id="price-value">₹5,000</span>
+                <span class="text-gray-600 text-sm">₹10,000</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Products Grid -->
+        <div class="lg:w-3/4">
+          <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+            <!-- Product 1 -->
+            <div class="product-card bg-white rounded-lg shadow-md overflow-hidden transition-all">
+              <div class="relative h-64 overflow-hidden">
+                <img src="https://readdy.ai/api/search-image?query=Premium%20vitamin%20C%20serum%20bottle%20with%20elegant%20design%2C%20professional%20product%20photography%20on%20plain%20background%2C%20soft%20lighting%2C%20luxury%20skincare%20aesthetic&width=500&height=500&seq=prod1&orientation=squarish"
+                  alt="Vitamin C Serum" class="w-full h-full object-cover object-top">
+                <div class="quick-view absolute inset-0 bg-black bg-opacity-50 flex items-center justify-center">
+                  <button class="quick-view-btn bg-white text-gray-800 px-4 py-2 rounded-button font-medium hover:bg-gray-100 transition-all whitespace-nowrap">Quick View</button>
+                </div>
+              </div>
+              <div class="p-4">
+                <div class="flex items-center mb-2">
+                  <span class="bg-primary/10 text-primary text-xs px-2 py-1 rounded-full">Skincare</span>
+                  <span class="bg-gray-100 text-gray-700 text-xs px-2 py-1 rounded-full ml-2">Serum</span>
+                </div>
+                <h3 class="text-lg font-semibold mb-1">Vitamin C Brightening Serum</h3>
+                <div class="flex items-center mb-3">
+                  <div class="flex text-yellow-400">
+                    <i class="ri-star-fill"></i>
+                    <i class="ri-star-fill"></i>
+                    <i class="ri-star-fill"></i>
+                    <i class="ri-star-fill"></i>
+                    <i class="ri-star-half-fill"></i>
+                  </div>
+                  <span class="text-gray-500 text-sm ml-1">(142)</span>
+                </div>
+                <div class="flex items-center justify-between">
+                  <div>
+                    <span class="text-gray-400 line-through text-sm">₹2,499</span>
+                    <span class="text-gray-800 font-bold ml-2">₹1,999</span>
+                  </div>
+                  <button class="w-10 h-10 flex items-center justify-center bg-primary/10 text-primary rounded-full hover:bg-primary/20 transition-all">
+                    <i class="ri-shopping-cart-2-line"></i>
+                  </button>
+                </div>
+              </div>
+            </div>
+
+            <!-- Product 2 -->
+            <div class="product-card bg-white rounded-lg shadow-md overflow-hidden transition-all">
+              <div class="relative h-64 overflow-hidden">
+                <img src="https://readdy.ai/api/search-image?query=Luxury%20rose%20gold%20lipstick%20tube%20with%20elegant%20design%2C%20professional%20product%20photography%20on%20plain%20background%2C%20soft%20lighting%2C%20high%20end%20makeup%20aesthetic&width=500&height=500&seq=prod2&orientation=squarish"
+                  alt="Rose Gold Lipstick" class="w-full h-full object-cover object-top">
+                <div class="quick-view absolute inset-0 bg-black bg-opacity-50 flex items-center justify-center">
+                  <button class="quick-view-btn bg-white text-gray-800 px-4 py-2 rounded-button font-medium hover:bg-gray-100 transition-all whitespace-nowrap">Quick View</button>
+                </div>
+                <div class="absolute top-3 left-3 bg-red-500 text-white text-xs px-2 py-1 rounded-full">Sale</div>
+              </div>
+              <div class="p-4">
+                <div class="flex items-center mb-2">
+                  <span class="bg-primary/10 text-primary text-xs px-2 py-1 rounded-full">Makeup</span>
+                  <span class="bg-gray-100 text-gray-700 text-xs px-2 py-1 rounded-full ml-2">Lips</span>
+                </div>
+                <h3 class="text-lg font-semibold mb-1">Matte Luxury Lipstick</h3>
+                <div class="flex items-center mb-3">
+                  <div class="flex text-yellow-400">
+                    <i class="ri-star-fill"></i>
+                    <i class="ri-star-fill"></i>
+                    <i class="ri-star-fill"></i>
+                    <i class="ri-star-fill"></i>
+                    <i class="ri-star-fill"></i>
+                  </div>
+                  <span class="text-gray-500 text-sm ml-1">(89)</span>
+                </div>
+                <div class="flex items-center justify-between">
+                  <div>
+                    <span class="text-gray-400 line-through text-sm">₹1,299</span>
+                    <span class="text-gray-800 font-bold ml-2">₹899</span>
+                  </div>
+                  <button class="w-10 h-10 flex items-center justify-center bg-primary/10 text-primary rounded-full hover:bg-primary/20 transition-all">
+                    <i class="ri-shopping-cart-2-line"></i>
+                  </button>
+                </div>
+              </div>
+            </div>
+
+            <!-- Product 3 -->
+            <div class="product-card bg-white rounded-lg shadow-md overflow-hidden transition-all">
+              <div class="relative h-64 overflow-hidden">
+                <img src="https://readdy.ai/api/search-image?query=Premium%20hyaluronic%20acid%20moisturizer%20jar%20with%20elegant%20design%2C%20professional%20product%20photography%20on%20plain%20background%2C%20soft%20lighting%2C%20luxury%20skincare%20aesthetic&width=500&height=500&seq=prod3&orientation=squarish"
+                  alt="Hyaluronic Moisturizer" class="w-full h-full object-cover object-top">
+                <div class="quick-view absolute inset-0 bg-black bg-opacity-50 flex items-center justify-center">
+                  <button class="quick-view-btn bg-white text-gray-800 px-4 py-2 rounded-button font-medium hover:bg-gray-100 transition-all whitespace-nowrap">Quick View</button>
+                </div>
+              </div>
+              <div class="p-4">
+                <div class="flex items-center mb-2">
+                  <span class="bg-primary/10 text-primary text-xs px-2 py-1 rounded-full">Skincare</span>
+                  <span class="bg-gray-100 text-gray-700 text-xs px-2 py-1 rounded-full ml-2">Moisturizer</span>
+                </div>
+                <h3 class="text-lg font-semibold mb-1">Hyaluronic Acid Cream</h3>
+                <div class="flex items-center mb-3">
+                  <div class="flex text-yellow-400">
+                    <i class="ri-star-fill"></i>
+                    <i class="ri-star-fill"></i>
+                    <i class="ri-star-fill"></i>
+                    <i class="ri-star-fill"></i>
+                    <i class="ri-star-line"></i>
+                  </div>
+                  <span class="text-gray-500 text-sm ml-1">(76)</span>
+                </div>
+                <div class="flex items-center justify-between">
+                  <div>
+                    <span class="text-gray-400 line-through text-sm">₹2,799</span>
+                    <span class="text-gray-800 font-bold ml-2">₹2,299</span>
+                  </div>
+                  <button class="w-10 h-10 flex items-center justify-center bg-primary/10 text-primary rounded-full hover:bg-primary/20 transition-all">
+                    <i class="ri-shopping-cart-2-line"></i>
+                  </button>
+                </div>
+              </div>
+            </div>
+
+            <!-- Product 4 -->
+            <div class="product-card bg-white rounded-lg shadow-md overflow-hidden transition-all">
+              <div class="relative h-64 overflow-hidden">
+                <img src="https://readdy.ai/api/search-image?query=Beautiful%20eyeshadow%20palette%20with%20multiple%20colors%2C%20professional%20product%20photography%20on%20plain%20background%2C%20soft%20lighting%2C%20luxury%20makeup%20aesthetic&width=500&height=500&seq=prod4&orientation=squarish"
+                  alt="Eyeshadow Palette" class="w-full h-full object-cover object-top">
+                <div class="quick-view absolute inset-0 bg-black bg-opacity-50 flex items-center justify-center">
+                  <button class="quick-view-btn bg-white text-gray-800 px-4 py-2 rounded-button font-medium hover:bg-gray-100 transition-all whitespace-nowrap">Quick View</button>
+                </div>
+                <div class="absolute top-3 left-3 bg-green-500 text-white text-xs px-2 py-1 rounded-full">Bestseller</div>
+              </div>
+              <div class="p-4">
+                <div class="flex items-center mb-2">
+                  <span class="bg-primary/10 text-primary text-xs px-2 py-1 rounded-full">Makeup</span>
+                  <span class="bg-gray-100 text-gray-700 text-xs px-2 py-1 rounded-full ml-2">Eyes</span>
+                </div>
+                <h3 class="text-lg font-semibold mb-1">Nude Elegance Palette (12 Shades)</h3>
+                <div class="flex items-center mb-3">
+                  <div class="flex text-yellow-400">
+                    <i class="ri-star-fill"></i>
+                    <i class="ri-star-fill"></i>
+                    <i class="ri-star-fill"></i>
+                    <i class="ri-star-fill"></i>
+                    <i class="ri-star-fill"></i>
+                  </div>
+                  <span class="text-gray-500 text-sm ml-1">(234)</span>
+                </div>
+                <div class="flex items-center justify-between">
+                  <div>
+                    <span class="text-gray-400 line-through text-sm">₹1,999</span>
+                    <span class="text-gray-800 font-bold ml-2">₹1,599</span>
+                  </div>
+                  <button class="w-10 h-10 flex items-center justify-center bg-primary/10 text-primary rounded-full hover:bg-primary/20 transition-all">
+                    <i class="ri-shopping-cart-2-line"></i>
+                  </button>
+                </div>
+              </div>
+            </div>
+
+            <!-- Product 5 -->
+            <div class="product-card bg-white rounded-lg shadow-md overflow-hidden transition-all">
+              <div class="relative h-64 overflow-hidden">
+                <img src="https://readdy.ai/api/search-image?query=Luxury%20hair%20serum%20bottle%20with%20elegant%20design%2C%20professional%20product%20photography%20on%20plain%20background%2C%20soft%20lighting%2C%20premium%20haircare%20aesthetic&width=500&height=500&seq=prod5&orientation=squarish"
+                  alt="Hair Serum" class="w-full h-full object-cover object-top">
+                <div class="quick-view absolute inset-0 bg-black bg-opacity-50 flex items-center justify-center">
+                  <button class="quick-view-btn bg-white text-gray-800 px-4 py-2 rounded-button font-medium hover:bg-gray-100 transition-all whitespace-nowrap">Quick View</button>
+                </div>
+              </div>
+              <div class="p-4">
+                <div class="flex items-center mb-2">
+                  <span class="bg-primary/10 text-primary text-xs px-2 py-1 rounded-full">Haircare</span>
+                  <span class="bg-gray-100 text-gray-700 text-xs px-2 py-1 rounded-full ml-2">Serum</span>
+                </div>
+                <h3 class="text-lg font-semibold mb-1">Argan Oil Hair Serum</h3>
+                <div class="flex items-center mb-3">
+                  <div class="flex text-yellow-400">
+                    <i class="ri-star-fill"></i>
+                    <i class="ri-star-fill"></i>
+                    <i class="ri-star-fill"></i>
+                    <i class="ri-star-fill"></i>
+                    <i class="ri-star-half-fill"></i>
+                  </div>
+                  <span class="text-gray-500 text-sm ml-1">(98)</span>
+                </div>
+                <div class="flex items-center justify-between">
+                  <div>
+                    <span class="text-gray-400 line-through text-sm">₹1,499</span>
+                    <span class="text-gray-800 font-bold ml-2">₹1,199</span>
+                  </div>
+                  <button class="w-10 h-10 flex items-center justify-center bg-primary/10 text-primary rounded-full hover:bg-primary/20 transition-all">
+                    <i class="ri-shopping-cart-2-line"></i>
+                  </button>
+                </div>
+              </div>
+            </div>
+
+            <!-- Product 6 -->
+            <div class="product-card bg-white rounded-lg shadow-md overflow-hidden transition-all">
+              <div class="relative h-64 overflow-hidden">
+                <img src="https://readdy.ai/api/search-image?query=Premium%20face%20mask%20jar%20with%20elegant%20design%2C%20professional%20product%20photography%20on%20plain%20background%2C%20soft%20lighting%2C%20luxury%20skincare%20aesthetic&width=500&height=500&seq=prod6&orientation=squarish"
+                  alt="Clay Face Mask" class="w-full h-full object-cover object-top">
+                <div class="quick-view absolute inset-0 bg-black bg-opacity-50 flex items-center justify-center">
+                  <button class="quick-view-btn bg-white text-gray-800 px-4 py-2 rounded-button font-medium hover:bg-gray-100 transition-all whitespace-nowrap">Quick View</button>
+                </div>
+              </div>
+              <div class="p-4">
+                <div class="flex items-center mb-2">
+                  <span class="bg-primary/10 text-primary text-xs px-2 py-1 rounded-full">Skincare</span>
+                  <span class="bg-gray-100 text-gray-700 text-xs px-2 py-1 rounded-full ml-2">Mask</span>
+                </div>
+                <h3 class="text-lg font-semibold mb-1">Detox Clay Face Mask</h3>
+                <div class="flex items-center mb-3">
+                  <div class="flex text-yellow-400">
+                    <i class="ri-star-fill"></i>
+                    <i class="ri-star-fill"></i>
+                    <i class="ri-star-fill"></i>
+                    <i class="ri-star-fill"></i>
+                    <i class="ri-star-line"></i>
+                  </div>
+                  <span class="text-gray-500 text-sm ml-1">(67)</span>
+                </div>
+                <div class="flex items-center justify-between">
+                  <div>
+                    <span class="text-gray-400 line-through text-sm">₹1,199</span>
+                    <span class="text-gray-800 font-bold ml-2">₹899</span>
+                  </div>
+                  <button class="w-10 h-10 flex items-center justify-center bg-primary/10 text-primary rounded-full hover:bg-primary/20 transition-all">
+                    <i class="ri-shopping-cart-2-line"></i>
+                  </button>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Load More Button -->
+          <div class="flex justify-center mt-10">
+            <button class="bg-white border border-gray-300 hover:bg-gray-50 text-gray-800 px-6 py-3 rounded-button font-medium transition-all whitespace-nowrap flex items-center">
+              Load More Products
+              <i class="ri-arrow-down-line ml-2"></i>
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- About Us Section -->
+  <section id="about" class="py-16 px-6 bg-white">
+    <div class="container mx-auto">
+      <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+        <div>
+          <img src="https://readdy.ai/api/search-image?query=Beautiful%20woman%20with%20natural%20glowing%20skin%20applying%20skincare%20product%2C%20professional%20beauty%20photography%2C%20soft%20lighting%2C%20elegant%20setting%2C%20luxury%20spa%20aesthetic&width=600&height=500&seq=about&orientation=landscape"
+            alt="Our Story" class="rounded-lg shadow-lg w-full h-auto">
+        </div>
+        <div>
+          <div class="inline-block px-4 py-2 bg-primary/10 text-primary rounded-full mb-4">Our Story</div>
+          <h2 class="text-3xl md:text-4xl font-bold mb-6 serif-font">Beauty Redefined Since 2015</h2>
+          <p class="text-gray-600 mb-6">BeautyBloom was born from a passion to make premium, effective beauty products accessible to everyone. We believe that true beauty comes from healthy, nourished skin and the confidence that radiates from within.</p>
+          <p class="text-gray-600 mb-8">Every product in our collection is carefully formulated with the finest natural ingredients, rigorously tested, and crafted with love. We're committed to cruelty-free practices and sustainable beauty that's kind to both you and the planet.</p>
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+            <div class="flex items-start">
+              <div class="w-12 h-12 flex items-center justify-center bg-primary/10 text-primary rounded-full mr-4 flex-shrink-0">
+                <i class="ri-heart-line text-xl"></i>
+              </div>
+              <div>
+                <h3 class="text-lg font-semibold mb-2">Cruelty-Free</h3>
+                <p class="text-gray-600">All our products are 100% cruelty-free and vegan-friendly.</p>
+              </div>
+            </div>
+            <div class="flex items-start">
+              <div class="w-12 h-12 flex items-center justify-center bg-primary/10 text-primary rounded-full mr-4 flex-shrink-0">
+                <i class="ri-truck-line text-xl"></i>
+              </div>
+              <div>
+                <h3 class="text-lg font-semibold mb-2">Free Shipping</h3>
+                <p class="text-gray-600">Enjoy free delivery on all orders above ₹999 across India.</p>
+              </div>
+            </div>
+            <div class="flex items-start">
+              <div class="w-12 h-12 flex items-center justify-center bg-primary/10 text-primary rounded-full mr-4 flex-shrink-0">
+                <i class="ri-leaf-line text-xl"></i>
+              </div>
+              <div>
+                <h3 class="text-lg font-semibold mb-2">Natural Ingredients</h3>
+                <p class="text-gray-600">Formulated with botanical extracts and natural actives.</p>
+              </div>
+            </div>
+            <div class="flex items-start">
+              <div class="w-12 h-12 flex items-center justify-center bg-primary/10 text-primary rounded-full mr-4 flex-shrink-0">
+                <i class="ri-shield-check-line text-xl"></i>
+              </div>
+              <div>
+                <h3 class="text-lg font-semibold mb-2">Dermatologist Tested</h3>
+                <p class="text-gray-600">All products are clinically tested and dermatologist approved.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Testimonials Section -->
+  <section id="testimonials" class="py-16 px-6 bg-gray-50">
+    <div class="container mx-auto">
+      <div class="text-center mb-12">
+        <h2 class="text-3xl md:text-4xl font-bold mb-4 serif-font">What Our Customers Say</h2>
+        <p class="text-gray-600 max-w-2xl mx-auto">Join thousands of happy customers who've transformed their beauty routine with BeautyBloom.</p>
+      </div>
+      <div class="relative" id="testimonial-slider">
+        <div class="flex overflow-x-hidden" id="testimonial-container">
+          <!-- Testimonial 1 -->
+          <div class="testimonial-slide min-w-full md:min-w-[33.333%] px-4">
+            <div class="bg-white rounded-lg shadow-md p-6 h-full">
+              <div class="flex text-yellow-400 mb-4">
+                <i class="ri-star-fill"></i>
+                <i class="ri-star-fill"></i>
+                <i class="ri-star-fill"></i>
+                <i class="ri-star-fill"></i>
+                <i class="ri-star-fill"></i>
+              </div>
+              <p class="text-gray-600 mb-6">"The Vitamin C serum is absolutely incredible! I've been using it for just 3 weeks and my skin already looks brighter and more even-toned. The texture is so lightweight and absorbs quickly. Definitely my new holy grail product!"</p>
+              <div class="flex items-center">
+                <div class="w-12 h-12 rounded-full overflow-hidden mr-4">
+                  <img src="https://readdy.ai/api/search-image?query=Professional%20headshot%20of%20an%20Indian%20woman%20in%20her%2020s%20with%20glowing%20skin%20and%20a%20warm%20smile%2C%20neutral%20background%2C%20natural%20beauty&width=100&height=100&seq=test1&orientation=squarish"
+                    alt="Ananya Sharma" class="w-full h-full object-cover">
+                </div>
+                <div>
+                  <h4 class="font-semibold">Ananya Sharma</h4>
+                  <p class="text-gray-500 text-sm">Mumbai, Maharashtra</p>
+                </div>
+                <div class="ml-auto">
+                  <span class="bg-green-100 text-green-800 text-xs px-2 py-1 rounded-full flex items-center">
+                    <i class="ri-checkbox-circle-fill mr-1"></i>
+                    Verified Buyer
+                  </span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Testimonial 2 -->
+          <div class="testimonial-slide min-w-full md:min-w-[33.333%] px-4">
+            <div class="bg-white rounded-lg shadow-md p-6 h-full">
+              <div class="flex text-yellow-400 mb-4">
+                <i class="ri-star-fill"></i>
+                <i class="ri-star-fill"></i>
+                <i class="ri-star-fill"></i>
+                <i class="ri-star-fill"></i>
+                <i class="ri-star-fill"></i>
+              </div>
+              <p class="text-gray-600 mb-6">"I'm obsessed with the eyeshadow palette! The colors are so pigmented and blend beautifully. The staying power is amazing - it lasts all day without creasing. Plus, the packaging is so elegant. Worth every penny!"</p>
+              <div class="flex items-center">
+                <div class="w-12 h-12 rounded-full overflow-hidden mr-4">
+                  <img src="https://readdy.ai/api/search-image?query=Professional%20headshot%20of%20an%20Indian%20woman%20in%20her%2030s%20with%20a%20warm%20smile%2C%20neutral%20background%2C%20professional%20attire&width=100&height=100&seq=test2&orientation=squarish"
+                    alt="Priya Kapoor" class="w-full h-full object-cover">
+                </div>
+                <div>
+                  <h4 class="font-semibold">Priya Kapoor</h4>
+                  <p class="text-gray-500 text-sm">Delhi, NCR</p>
+                </div>
+                <div class="ml-auto">
+                  <span class="bg-green-100 text-green-800 text-xs px-2 py-1 rounded-full flex items-center">
+                    <i class="ri-checkbox-circle-fill mr-1"></i>
+                    Verified Buyer
+                  </span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Testimonial 3 -->
+          <div class="testimonial-slide min-w-full md:min-w-[33.333%] px-4">
+            <div class="bg-white rounded-lg shadow-md p-6 h-full">
+              <div class="flex text-yellow-400 mb-4">
+                <i class="ri-star-fill"></i>
+                <i class="ri-star-fill"></i>
+                <i class="ri-star-fill"></i>
+                <i class="ri-star-fill"></i>
+                <i class="ri-star-half-fill"></i>
+              </div>
+              <p class="text-gray-600 mb-6">"The hyaluronic acid cream has transformed my dry skin! It's so hydrating yet non-greasy. My skin feels plump and moisturized all day long. The delivery was super fast and the product was beautifully packaged. Highly recommend!"</p>
+              <div class="flex items-center">
+                <div class="w-12 h-12 rounded-full overflow-hidden mr-4">
+                  <img src="https://readdy.ai/api/search-image?query=Professional%20headshot%20of%20a%20South%20Indian%20woman%20in%20her%2020s%20with%20a%20warm%20smile%2C%20neutral%20background%2C%20casual%20elegant%20attire&width=100&height=100&seq=test3&orientation=squarish"
+                    alt="Meera Reddy" class="w-full h-full object-cover">
+                </div>
+                <div>
+                  <h4 class="font-semibold">Meera Reddy</h4>
+                  <p class="text-gray-500 text-sm">Bangalore, Karnataka</p>
+                </div>
+                <div class="ml-auto">
+                  <span class="bg-green-100 text-green-800 text-xs px-2 py-1 rounded-full flex items-center">
+                    <i class="ri-checkbox-circle-fill mr-1"></i>
+                    Verified Buyer
+                  </span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Navigation Dots -->
+        <div class="flex justify-center mt-8">
+          <button class="w-3 h-3 rounded-full bg-primary mx-1 testimonial-dot active" data-index="0"></button>
+          <button class="w-3 h-3 rounded-full bg-gray-300 mx-1 testimonial-dot" data-index="1"></button>
+          <button class="w-3 h-3 rounded-full bg-gray-300 mx-1 testimonial-dot" data-index="2"></button>
+        </div>
+
+        <!-- Navigation Arrows -->
+        <button class="absolute top-1/2 left-0 transform -translate-y-1/2 w-10 h-10 flex items-center justify-center bg-white rounded-full shadow-md text-gray-800 hover:bg-gray-100 focus:outline-none z-10 hidden md:flex" id="prev-testimonial">
+          <i class="ri-arrow-left-s-line text-xl"></i>
+        </button>
+        <button class="absolute top-1/2 right-0 transform -translate-y-1/2 w-10 h-10 flex items-center justify-center bg-white rounded-full shadow-md text-gray-800 hover:bg-gray-100 focus:outline-none z-10 hidden md:flex" id="next-testimonial">
+          <i class="ri-arrow-right-s-line text-xl"></i>
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact" class="py-16 px-6 bg-white">
+    <div class="container mx-auto">
+      <div class="grid grid-cols-1 lg:grid-cols-2 gap-12">
+        <div>
+          <div class="inline-block px-4 py-2 bg-primary/10 text-primary rounded-full mb-4">Get in Touch</div>
+          <h2 class="text-3xl md:text-4xl font-bold mb-6 serif-font">We're Here to Help You Glow</h2>
+          <p class="text-gray-600 mb-8">Have questions about our products or need skincare advice? Our beauty experts are here to assist you on your journey to radiant skin.</p>
+          <div class="space-y-6">
+            <div class="flex items-start">
+              <div class="w-12 h-12 flex items-center justify-center bg-primary/10 text-primary rounded-full mr-4 flex-shrink-0">
+                <i class="ri-map-pin-line text-xl"></i>
+              </div>
+              <div>
+                <h3 class="text-lg font-semibold mb-1">Our Location</h3>
+                <p class="text-gray-600">LALA, Cosmetic Hub<br>Mumbai, 400001, India</p>
+              </div>
+            </div>
+            <div class="flex items-start">
+              <div class="w-12 h-12 flex items-center justify-center bg-primary/10 text-primary rounded-full mr-4 flex-shrink-0">
+                <i class="ri-phone-line text-xl"></i>
+              </div>
+              <div>
+                <h3 class="text-lg font-semibold mb-1">Phone Number</h3>
+                <p class="text-gray-600">+91 98765 43210</p>
+                <p class="text-gray-600">Mon-Sat: 10:00 AM - 7:00 PM</p>
+              </div>
+            </div>
+            <div class="flex items-start">
+              <div class="w-12 h-12 flex items-center justify-center bg-primary/10 text-primary rounded-full mr-4 flex-shrink-0">
+                <i class="ri-mail-line text-xl"></i>
+              </div>
+              <div>
+                <h3 class="text-lg font-semibold mb-1">Email Address</h3>
+                <p class="text-gray-600">LaLA@beautybloom.com</p>
+                <p class="text-gray-600">LaLAsupport@beautybloom.com</p>
+              </div>
+            </div>
+          </div>
+          <div class="mt-8">
+            <h3 class="text-lg font-semibold mb-4">Connect With Us</h3>
+            <div class="flex space-x-4">
+              <a href="#" class="w-10 h-10 flex items-center justify-center bg-primary/10 text-primary rounded-full hover:bg-primary/20 transition-all">
+                <i class="ri-facebook-fill"></i>
+              </a>
+              <a href="#" class="w-10 h-10 flex items-center justify-center bg-primary/10 text-primary rounded-full hover:bg-primary/20 transition-all">
+                <i class="ri-instagram-line"></i>
+              </a>
+              <a href="#" class="w-10 h-10 flex items-center justify-center bg-primary/10 text-primary rounded-full hover:bg-primary/20 transition-all">
+                <i class="ri-youtube-line"></i>
+              </a>
+              <a href="#" class="w-10 h-10 flex items-center justify-center bg-primary/10 text-primary rounded-full hover:bg-primary/20 transition-all">
+                <i class="ri-twitter-x-line"></i>
+              </a>
+            </div>
+          </div>
+        </div>
+        <div>
+          <div class="bg-white rounded-lg shadow-md p-8">
+            <h3 class="text-2xl font-semibold mb-6 serif-font">Send Us a Message</h3>
+            <form id="contact-form">
+              <div class="mb-6">
+                <label for="name" class="block text-gray-700 mb-2">Your Name</label>
+                <input type="text" id="name" class="w-full px-4 py-3 rounded-button border-none bg-gray-100 focus:outline-none focus:ring-2 focus:ring-primary/30 text-sm" placeholder="Enter your full name" required>
+              </div>
+              <div class="mb-6">
+                <label for="email" class="block text-gray-700 mb-2">Email Address</label>
+                <input type="email" id="email" class="w-full px-4 py-3 rounded-button border-none bg-gray-100 focus:outline-none focus:ring-2 focus:ring-primary/30 text-sm" placeholder="Enter your email address" required>
+              </div>
+              <div class="mb-6">
+                <label for="phone" class="block text-gray-700 mb-2">Phone Number</label>
+                <input type="tel" id="phone" class="w-full px-4 py-3 rounded-button border-none bg-gray-100 focus:outline-none focus:ring-2 focus:ring-primary/30 text-sm" placeholder="Enter your phone number">
+              </div>
+              <div class="mb-6">
+                <label for="subject" class="block text-gray-700 mb-2">Subject</label>
+                <select id="subject" class="w-full px-4 py-3 rounded-button border-none bg-gray-100 focus:outline-none focus:ring-2 focus:ring-primary/30 text-sm pr-8 appearance-none" required>
+                  <option value="" disabled selected>Select a subject</option>
+                  <option value="product-inquiry">Product Inquiry</option>
+                  <option value="order-status">Order Status</option>
+                  <option value="skincare-advice">Skincare Advice</option>
+                  <option value="return-exchange">Return or Exchange</option>
+                  <option value="feedback">Feedback</option>
+                  <option value="other">Other</option>
+                </select>
+              </div>
+              <div class="mb-6">
+                <label for="message" class="block text-gray-700 mb-2">Your Message</label>
+                <textarea id="message" rows="5" class="w-full px-4 py-3 rounded-button border-none bg-gray-100 focus:outline-none focus:ring-2 focus:ring-primary/30 text-sm" placeholder="Type your message here..." required></textarea>
+              </div>
+              <div class="flex items-center mb-6">
+                <input type="checkbox" id="subscribe" class="custom-checkbox mr-3">
+                <label for="subscribe" class="text-gray-600 text-sm">Subscribe to our newsletter for exclusive beauty tips and special offers.</label>
+              </div>
+              <div class="flex flex-wrap gap-4">
+                <button type="submit" class="bg-primary hover:bg-primary/90 text-white px-8 py-3 rounded-button font-medium transition-all whitespace-nowrap">Send Message</button>
+                <a href="https://wa.me/919876543210" target="_blank" class="bg-green-500 hover:bg-green-600 text-white px-8 py-3 rounded-button font-medium transition-all flex items-center whitespace-nowrap">
+                  <i class="ri-whatsapp-line mr-2"></i>
+                  Chat on WhatsApp
+                </a>
+              </div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-gray-900 text-white pt-16 pb-8 px-6">
+    <div class="container mx-auto">
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+        <div>
+          <a href="#" class="text-3xl font-['Pacifico'] text-primary mb-6 inline-block">BeautyBloom</a>
+          <p class="text-gray-400 mb-6">Your trusted destination for premium cosmetics and skincare. Empowering beauty, one product at a time since 2015.</p>
+          <div class="flex space-x-4">
+            <a href="#" class="w-10 h-10 flex items-center justify-center bg-gray-800 rounded-full hover:bg-gray-700 transition-all">
+              <i class="ri-facebook-fill"></i>
+            </a>
+            <a href="#" class="w-10 h-10 flex items-center justify-center bg-gray-800 rounded-full hover:bg-gray-700 transition-all">
+              <i class="ri-instagram-line"></i>
+            </a>
+            <a href="#" class="w-10 h-10 flex items-center justify-center bg-gray-800 rounded-full hover:bg-gray-700 transition-all">
+              <i class="ri-youtube-line"></i>
+            </a>
+            <a href="#" class="w-10 h-10 flex items-center justify-center bg-gray-800 rounded-full hover:bg-gray-700 transition-all">
+              <i class="ri-twitter-x-line"></i>
+            </a>
+          </div>
+        </div>
+        <div>
+          <h3 class="text-lg font-semibold mb-6">Quick Links</h3>
+          <ul class="space-y-3">
+            <li><a href="#" class="text-gray-400 hover:text-primary transition-colors">Home</a></li>
+            <li><a href="#categories" class="text-gray-400 hover:text-primary transition-colors">Categories</a></li>
+            <li><a href="#about" class="text-gray-400 hover:text-primary transition-colors">About Us</a></li>
+            <li><a href="#testimonials" class="text-gray-400 hover:text-primary transition-colors">Reviews</a></li>
+            <li><a href="#contact" class="text-gray-400 hover:text-primary transition-colors">Contact</a></li>
+            <li><a href="#" class="text-gray-400 hover:text-primary transition-colors">Blog</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3 class="text-lg font-semibold mb-6">Customer Service</h3>
+          <ul class="space-y-3">
+            <li><a href="#" class="text-gray-400 hover:text-primary transition-colors">My Account</a></li>
+            <li><a href="#" class="text-gray-400 hover:text-primary transition-colors">Track Order</a></li>
+            <li><a href="#" class="text-gray-400 hover:text-primary transition-colors">Shipping Policy</a></li>
+            <li><a href="#" class="text-gray-400 hover:text-primary transition-colors">Return Policy</a></li>
+            <li><a href="#" class="text-gray-400 hover:text-primary transition-colors">FAQs</a></li>
+            <li><a href="#" class="text-gray-400 hover:text-primary transition-colors">Terms & Conditions</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3 class="text-lg font-semibold mb-6">Newsletter</h3>
+          <p class="text-gray-400 mb-4">Subscribe to receive beauty tips, new arrivals, and exclusive offers.</p>
+          <form class="mb-6">
+            <div class="flex">
+              <input type="email" placeholder="Your email address" class="flex-grow px-4 py-3 rounded-l-button border-none bg-gray-800 focus:outline-none focus:ring-2 focus:ring-primary/30 text-sm text-white">
+              <button type="submit" class="bg-primary hover:bg-primary/90 text-white px-4 py-3 rounded-r-button font-medium transition-all whitespace-nowrap">Subscribe</button>
+            </div>
+          </form>
+          <h3 class="text-lg font-semibold mb-4">We Accept</h3>
+          <div class="flex space-x-3">
+            <div class="w-10 h-10 flex items-center justify-center bg-gray-800 rounded text-white">
+              <i class="ri-visa-fill text-xl"></i>
+            </div>
+            <div class="w-10 h-10 flex items-center justify-center bg-gray-800 rounded text-white">
+              <i class="ri-mastercard-fill text-xl"></i>
+            </div>
+            <div class="w-10 h-10 flex items-center justify-center bg-gray-800 rounded text-white">
+              <i class="ri-paypal-fill text-xl"></i>
+            </div>
+            <div class="w-10 h-10 flex items-center justify-center bg-gray-800 rounded text-white">
+              <i class="ri-bank-card-line text-xl"></i>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="border-t border-gray-800 mt-12 pt-8">
+        <div class="flex flex-col md:flex-row justify-between items-center">
+          <p class="text-gray-400 text-sm mb-4 md:mb-0">© 2025 Lala BeautyBloom. All rights reserved.</p>
+          <div class="flex space-x-6">
+            <a href="#" class="text-gray-400 hover:text-primary text-sm">Privacy Policy</a>
+            <a href="#" class="text-gray-400 hover:text-primary text-sm">Terms of Service</a>
+            <a href="#" class="text-gray-400 hover:text-primary text-sm">Sitemap</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Quick View Modal -->
+  <div id="quick-view-modal" class="fixed inset-0 z-50 hidden">
+    <div class="absolute inset-0 bg-black bg-opacity-50"></div>
+    <div class="absolute inset-0 flex items-center justify-center p-4">
+      <div class="bg-white rounded-lg w-full max-w-4xl max-h-[90vh] overflow-y-auto relative">
+        <button id="close-modal" class="absolute right-4 top-4 w-8 h-8 flex items-center justify-center text-gray-500 hover:text-gray-700">
+          <i class="ri-close-line text-2xl"></i>
+        </button>
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-8 p-8">
+          <div class="relative">
+            <img id="modal-product-image" src="" alt="" class="w-full h-auto rounded-lg">
+          </div>
+          <div>
+            <h2 id="modal-product-name" class="text-2xl font-semibold mb-2"></h2>
+            <div class="flex items-center mb-4">
+              <div class="flex text-yellow-400">
+                <i class="ri-star-fill"></i>
+                <i class="ri-star-fill"></i>
+                <i class="ri-star-fill"></i>
+                <i class="ri-star-fill"></i>
+                <i class="ri-star-half-fill"></i>
+              </div>
+              <span class="text-gray-500 text-sm ml-2">(142 reviews)</span>
+            </div>
+            <div class="mb-4">
+              <span id="modal-product-original-price" class="text-gray-400 line-through text-lg"></span>
+              <span id="modal-product-price" class="text-2xl font-bold text-gray-800 ml-2"></span>
+            </div>
+            <p id="modal-product-description" class="text-gray-600 mb-6"></p>
+            <div class="mb-6">
+              <h3 class="font-medium mb-2">Category</h3>
+              <div id="modal-product-category" class="flex gap-2"></div>
+            </div>
+            <div class="mb-6">
+              <h3 class="font-medium mb-2">Size</h3>
+              <div class="flex gap-2">
+                <button class="size-btn px-4 py-2 border border-gray-300 rounded-button hover:border-primary hover:text-primary">30ml</button>
+                <button class="size-btn px-4 py-2 border border-gray-300 rounded-button hover:border-primary hover:text-primary">50ml</button>
+                <button class="size-btn px-4 py-2 border border-gray-300 rounded-button hover:border-primary hover:text-primary">100ml</button>
+              </div>
+            </div>
+            <div class="mb-6">
+              <h3 class="font-medium mb-2">Quantity</h3>
+              <div class="flex items-center">
+                <button id="decrease-quantity" class="w-10 h-10 flex items-center justify-center border border-gray-300 rounded-l-button hover:bg-gray-50">
+                  <i class="ri-subtract-line"></i>
+                </button>
+                <input type="number" id="quantity" value="1" min="1" class="w-16 h-10 border-y border-gray-300 text-center focus:outline-none" readonly>
+                <button id="increase-quantity" class="w-10 h-10 flex items-center justify-center border border-gray-300 rounded-r-button hover:bg-gray-50">
+                  <i class="ri-add-line"></i>
+                </button>
+              </div>
+            </div>
+            <button class="w-full bg-primary hover:bg-primary/90 text-white px-8 py-3 rounded-button font-medium transition-all flex items-center justify-center">
+              <i class="ri-shopping-cart-2-line mr-2"></i>
+              Add to Cart
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  
+    <script src="script.js"></script>
+</body>
+
+</html>
